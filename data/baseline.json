@@ -1,0 +1,54 @@
+{
+  "SNOW": {
+    "price": 276.35,
+    "volume": 20048988
+  },
+  "DRAM": {
+    "price": 66.08,
+    "volume": 37130042
+  },
+  "SNDK": {
+    "price": 1716.74,
+    "volume": 9624868
+  },
+  "MU": {
+    "price": 1019.0,
+    "volume": 45208892
+  },
+  "MRVL": {
+    "price": 216.87,
+    "volume": 32648060
+  },
+  "ARM": {
+    "price": 399.78,
+    "volume": 20449499
+  },
+  "NOK": {
+    "price": 15.98,
+    "volume": 162090920
+  },
+  "NVDA": {
+    "price": 222.45,
+    "volume": 197229540
+  },
+  "SPCE": {
+    "price": 7.16,
+    "volume": 283975373
+  },
+  "HPE": {
+    "price": 59.25,
+    "volume": 90528135
+  },
+  "RKLB": {
+    "price": 120.0,
+    "volume": 36660305
+  },
+  "INTC": {
+    "price": 107.39,
+    "volume": 132924736
+  },
+  "AMD": {
+    "price": 499.88,
+    "volume": 33164674
+  }
+}
